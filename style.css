@@ -1,11 +1,6 @@
-* {
-    box-sizing: border-box;
-}
-
 body {
     font-family: Arial, sans-serif;
     background-color: #eef2f7;
-    margin: 0;
     padding: 20px;
     color: #333;
 }
@@ -25,53 +20,6 @@ h1 {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-label {
-    display: block;
-    font-weight: bold;
-    margin-bottom: 8px;
-    color: #344054;
-}
-
-input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #d1d5db;
-    border-radius: 6px;
-    font-size: 14px;
-    background-color: #f9fafb;
-    outline: none;
-}
-
-input:focus {
-    border-color: #2563eb;
-    background-color: white;
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
-}
-
-button {
-    background-color: #2563eb;
-    color: white;
-    padding: 12px;
-    border: none;
-    border-radius: 6px;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background-color: #1d4ed8;
-}
-
-#buscarCEP {
-    margin-top: 10px;
-}
-
-button[type="submit"] {
-    width: 100%;
-    font-weight: bold;
-}
-
 p {
     text-align: center;
     color: #64748b;
@@ -89,24 +37,6 @@ p {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-@media (max-width: 600px) {
-    body {
-        padding: 15px;
-    }
-    h1 {
-        font-size: 24px;
-    }
-    #formCliente {
-        padding: 20px;
-    }
-    #buscarCEP {
-        width: 100%;
-    }
-    #grafico {
-        padding: 10px;
-    }
-}
-
 #listaClientes {
     background-color: white;
     max-width: 900px;
@@ -119,34 +49,28 @@ p {
 h2 {
     text-align: center;
     color: #26354a;
+    margin-bottom: 20px;
 }
 
-.tabela-container {
-    overflow-x: auto;
-}
+@media (max-width: 600px) {
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 20px;
-}
+    body {
+        padding: 15px;
+    }
 
-th {
-    background-color: #2563eb;
-    color: white;
-    padding: 12px;
-    text-align: left;
-}
+    h1 {
+        font-size: 24px;
+    }
 
-td {
-    padding: 12px;
-    border-bottom: 1px solid #ddd;
-}
+    #formCliente {
+        padding: 20px;
+    }
 
-tbody tr:nth-child(even) {
-    background-color: #f2f5fa;
-}
+    #grafico {
+        padding: 10px;
+    }
 
-tbody tr:hover {
-    background-color: #e0eaff;
+    #listaClientes {
+        padding: 15px;
+    }
 }
