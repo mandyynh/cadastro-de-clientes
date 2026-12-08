@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <h1>Cadastro de Clientes</h1>
+    <form id="formCliente">
+        <label>Nome: </label>
+        <input type="text" id ="nome" required>
+        <br><br>
+
+        <label>Telefone: </label>
+        <input type="text" id="telefone" required>
+        <br><br>
+
+        <label>CEP: </label>
+        <input type="text" id="cep" maxlength="9" pattern="[0-9]{5}-?[0-9]{3}" required>
+
+        <button type="button" id="buscarCEP">
+            Buscar CEP
+        </button>
+        <br><br>
+
+        <label>CPF: </label>
+        <input type="text" id="cpf" maxlength="14" pattern="[0-9]{3}\.?[0-9]{3}\.?[0-9]{3}-?[0-9]{2}" required>
+        <br><br>
+
+        <label>Endereço:</label>
+        <input type="text" id="endereco" required>
+        <br><br>
+
+        <label>Bairro:</label>
+        <input type="text" id="bairro" required>
+        <br><br>
+
+        <label>Cidade:</label>
+        <input type="text" id="cidade" required>
+        <br><br>
+
+        <label>Estado:</label>
+        <input type="text" id="estado" maxlength="2" required>
+        <br><br>
+
+        <button type="submit">Cadastrar Cliente</button>
+    </form>
+
+    <p>Bem-vindo ao nosso sistema!</p>
+
+    <canvas id="grafico"></canvas>
+    <section id="listaClientes">
+    <h2>Clientes cadastrados</h2>
+    <div class="tabela-container">
+        <table id="tabelaClientes">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Telefone</th>
+                    <th>Cidade</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="corpoTabela">
+            </tbody>
+        </table>
+    </div>
+</section>
+</body>
+</html>
